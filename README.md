@@ -21,7 +21,7 @@ This MCP provides AI agents with full access to:
 ### From GitHub
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sefaria-api-mcp.git
+git clone https://github.com/davad00/sefaria-api-mcp.git
 cd sefaria-api-mcp
 npm install
 npm run build
@@ -39,7 +39,7 @@ This MCP includes a Claw skill in the `skills/` directory. Install via ClawHub o
 
 ```bash
 # Clone and install
-git clone https://github.com/YOUR_USERNAME/sefaria-api-mcp.git
+git clone https://github.com/davad00/sefaria-api-mcp.git
 cd sefaria-api-mcp
 npm install
 npm run build

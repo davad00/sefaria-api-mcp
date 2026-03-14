@@ -21,16 +21,16 @@
     "ai",
     "texts"
   ],
-  "author": "Your Name <your.email@example.com>",
+  "author": "Dave <shuhs00@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/sefaria-api-mcp.git"
+    "url": "https://github.com/davad00/sefaria-api-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/sefaria-api-mcp/issues"
+    "url": "https://github.com/davad00/sefaria-api-mcp/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/sefaria-api-mcp#readme",
+  "homepage": "https://github.com/davad00/sefaria-api-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
     "zod": "^3.23.0"
